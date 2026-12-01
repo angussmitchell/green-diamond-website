@@ -20,7 +20,7 @@ directly from another site at `https://angussmitchell.github.io/green-diamond-we
 
 ## Tweaks (in `viewer.html`)
 
-- Background colour: `background: #efede4;`
+- Background: transparent, so the Cargo page shows through. For a solid colour, change `background: transparent;` on `html, body` to e.g. `#efede4`.
 - Spin speed: `rotation-per-second="20deg"`; remove `auto-rotate` to stop spinning.
 - Starting view: `camera-orbit="-40deg 70deg 105%"` (turn, height, zoom).
 - Remove `camera-controls` to stop visitors dragging the model.
