@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seed cleaning machine, 3D view</title>
+<!-- Self-hosted 3D viewer for greendiamond.au. Upload this file next to seed_cleaner_web.glb. -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
+<style>
+  html, body { margin: 0; height: 100%; background: #efede4; }   /* match the Cargo page colour */
+  model-viewer { width: 100%; height: 100%; --poster-color: transparent; background: transparent; }
+</style>
+</head>
+<body>
+<model-viewer
+  src="seed_cleaner_web.glb"
+  alt="Seed cleaning machine"
+  camera-controls
+  auto-rotate
+  auto-rotate-delay="0"
+  rotation-per-second="20deg"
+  camera-orbit="-40deg 70deg 105%"
+  environment-image="neutral"
+  shadow-intensity="0.8"
+  shadow-softness="0.9"
+  exposure="1.05"
+  interaction-prompt="none"
+  disable-pan
+  touch-action="pan-y"
+  loading="eager">
+</model-viewer>
+</body>
+</html>
